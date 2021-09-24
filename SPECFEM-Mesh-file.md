@@ -9,7 +9,8 @@ Currently, we provide two data format to store the GLAD-M25.
 #### 1. Adios format
 
 In order to use Adios format, you need to install the adios libarary on the computing cluster.
-...
+
+[Lucas, could you update this section?]
 
 
 #### 2. Binary format.

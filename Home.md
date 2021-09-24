@@ -4,9 +4,14 @@ Welcome to the GLAD-M25 wiki!
 
 We used this page to host the information regarding to the GLAD-M25 for now. The offical website for GLAD-M25 is under construction and will be released when it is ready.
 
-### Introduction
+### 1. Introduction
 This wiki is used to host GLobal ADjoint tomography model, GLAD-M25.
 
+It contains several sub-pages:
+1. [SphTool](https://github.com/computational-seismology/GLAD-M25/wiki/SphTool:-Spherical-Harmonics-Tools-for-Visualization): for visualization purpose only.
+2. [SPECFEM Mesh file](): for high-precision model file and earthquake simulation in `SPECFEM3D_GLOBE`
+
+### 2. Citation:
 If you plan to use it in your research, please considering citing this paper:
 
 `

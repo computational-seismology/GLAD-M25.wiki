@@ -1,8 +1,10 @@
 # [GLAD-M25] Model Formats
 
-This page contains information for high-resolution model file of [GLAD-M25] that can be directly used in [SPECFEM3D_GLOBE] for waveform simulation.
+This page contains information for high-resolution model file of [GLAD-M25] that
+can be directly used in [SPECFEM3D_GLOBE] for waveform simulation.
 
 Currently, we provide two data format to store the GLAD-M25.
+
 1. [ADIOS] (`.bp`) format
 2. Binary format
 
@@ -23,9 +25,8 @@ There are a total of three steps to get [ADIOS] running.
 
 ### 1.1. Download and Unzip
 
-Important to note is the fact that with updated versions the link may
-change as noted below. However, installation procedure should stay more or less
-the same.
+Important to note is the fact that with updated versions the link may change as
+noted below. However, installation procedure should stay more or less the same.
 
 ```bash
 # Where
@@ -48,9 +49,9 @@ tar -xzvf adios.tar.gz --strip-components=1 -C $ADIOS_DIR
 
 ### 1.2. Compile
 
-Whe you define the compilers it is important to choose the same ones as you choose 
-for the compilation of [SPECFEM3D_GLOBE] -- this avoids incompatitbility issues.
-Here, for simplicity's sake, we choose [gcc] and  [openmpi] compiled with [gcc].
+Whe you define the compilers it is important to choose the same ones as you
+choose for the compilation of [SPECFEM3D_GLOBE] -- this avoids incompatitbility
+issues. Here, for simplicity's sake, we choose [gcc].
 
 
 ```bash
@@ -94,7 +95,10 @@ ADIOS_CONFIG="$ADIOS_DESTDIR/bin/adios_config"
 
 ```
 
-Then, move the model file to [SPECFEM3D_GLOBE]`/DATA/GLL` -- create the 
+Note that the `...` are just place holders for all the other configuration
+flags.
+
+Then, move the model file to [SPECFEM3D_GLOBE]`/DATA/GLL` -- create the
 directory if it doesn't exist.
 
 ```bash

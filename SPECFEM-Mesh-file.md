@@ -37,11 +37,13 @@ ADIOS_DIR="${PACKAGE_DIR}/adios"
 ADIOS_LINK="https://users.nccs.gov/~pnorbert/adios-1.13.1.tar.gz"
 
 # Change your directory
-cd $ADIOS_DIR
+cd $PACKAGE_DIR
 mkdir adios
 
 # Dowloading the tarball at the link location and renaming it
 wget --no-check-certificate -O adios.tar.gz $ADIOS_LINK
+# or on, e.g., macOS
+curl $ADIOS_LINK --output adios.tar.gz  
 
 # Decompress
 tar -xzvf adios.tar.gz --strip-components=1 -C $ADIOS_DIR

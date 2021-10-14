@@ -11,7 +11,7 @@ It contains several sub-pages:
 1. [SphTool](https://github.com/computational-seismology/GLAD-M25/wiki/SphTool:-Spherical-Harmonics-Tools-for-Visualization): for visualization purpose only.
 2. [SPECFEM Mesh file](https://github.com/computational-seismology/GLAD-M25/wiki/SPECFEM-Mesh-file): for high-precision model file and earthquake simulation in `SPECFEM3D_GLOBE`
 
-### 2. Citation:
+### 2. Citation
 If you plan to use it in your research, please considering citing this paper:
 
 `

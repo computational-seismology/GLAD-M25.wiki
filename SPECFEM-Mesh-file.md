@@ -1,15 +1,20 @@
-# [GLAD-M25] Model Formats
+## [GLAD-M25] Model Formats
 
 This page contains information for high-resolution model file of [GLAD-M25] that
 can be directly used in [SPECFEM3D_GLOBE] for waveform simulation.
 
 Currently, we provide two data format to store the GLAD-M25.
 
-1. [ADIOS] (`.bp`) format
-2. Binary format
+1. Binary format
+2. [ADIOS1] (`.bp`) format
+3. [ADIOS2] (`.bp`) format
 
 
-## 1. [ADIOS] format
+### 1. Binary format.
+
+To be released soon.
+
+### 2. [ADIOS1] format
 
 In order to use Adios format, you need to install the adios library on the 
 computing cluster. In the following, we will provide all the info you need 
@@ -23,7 +28,7 @@ There are a total of three steps to get [ADIOS] running.
 3. Add necessary flags to [SPECFEM3D_GLOBE] configuration
 
 
-### 1.1. Download and Unzip
+#### 2.1. Download and Unzip
 
 Important to note is the fact that with updated versions the link may change as
 noted below. However, installation procedure should stay more or less the same.
@@ -49,7 +54,7 @@ curl $ADIOS_LINK --output adios.tar.gz
 tar -xzvf adios.tar.gz --strip-components=1 -C $ADIOS_DIR
 ```
 
-### 1.2. Compile
+#### 2.2. Compile
 
 Whe you define the compilers it is important to choose the same ones as you
 choose for the compilation of [SPECFEM3D_GLOBE] -- this avoids incompatitbility
@@ -57,7 +62,7 @@ issues. Here, for simplicity's sake, we choose [gcc].
 
 
 ```bash
-# Where to build -- we choose in place
+## Where to build -- we choose in place
 ADIOS_DESTDIR="${ADIOS_DIR}/build"
 
 # C/C++/Fortran compiler
@@ -78,7 +83,7 @@ make install
 
 ```
 
-### 1.3. Configure Specfem
+#### 2.3. Configure Specfem
 
 Here, three things have to happen. First, [SPECFEM3D_GLOBE] has to be configured
 to use ADIOS. Second, the model file has to be copied to the `GLL` directory.
@@ -136,9 +141,7 @@ Then, you are set to compile [SPECFEM3D_GLOBE]'s mesher.
 A full suite of scripts that brings you from nothing to simulation is provided
 here: [SpecfemMagic].
 
-## 2. Binary format.
 
-To be released soon.
 
 
 
